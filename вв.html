@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Архитектура беспарольной аутентификации — SecureEdu</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f7f8fa;
+      --text: #111318;
+      --muted: #4b5563;
+      --border: #d1d5db;
+      --accent: #1d4ed8;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--text);
+      background-color: var(--bg);
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.25;
+      color: var(--text);
+    }
+
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 20px 24px;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 20px;
+      color: var(--text);
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    a {
+      color: var(--accent);
+    }
+
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 14px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Проект: Архитектура защиты беспарольной аутентификации</h1>
+      <p class="subtitle">Университетский портал SecureEdu • Passkeys, TOTP, Magic Links, STRIDE, RBAC</p>
+    </header>
+
+    <section>
+      <h2>Назначение ресурса</h2>
+      <p>
+        Страница опубликована через GitHub Pages и служит точкой входа для документации, схем и материалов проекта по защите системы беспарольной аутентификации.
+      </p>
+    </section>
+
+    <section>
+      <h2>Основные компоненты работы</h2>
+      <ul>
+        <li><strong>Методы аутентификации:</strong> Passkeys (WebAuthn / FIDO2), одноразовые коды TOTP и защищённые Magic Links.</li>
+        <li><strong>Моделирование угроз:</strong> анализ атак и контрмер по методологии STRIDE.</li>
+        <li><strong>Разграничение доступа:</strong> ролевая модель RBAC для пользователей и администраторов портала.</li>
+      </ul>
+    </section>
+
+    <footer>
+      Репозиторий: <code>bmukhamedia-afk/-</code> • Ветка: <code>main</code>
+    </footer>
+  </div>
+</body>
+</html>
